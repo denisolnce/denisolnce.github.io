@@ -22,8 +22,9 @@ profile:
   display: true
   title:
   details: |
-    Building since 2016 — backend initially, infrastructure predominantly since 2019.
-    <br> I run multi-cloud Kubernetes platforms across cloud providers. As well as fleets of VMs for simpler applications.
+    I run Kubernetes platforms on AWS, GCP and Hetzner. As well as fleets of VMs for simpler applications.
+    <br> Building since 2016 — backend initially, infrastructure predominantly since 2019.
+    <br> Terraform lead since 2020. All PRs and big changes go through me.
     <br> Excel at Infrastructure as Code module design and self-service provisioning.
     <br> Obsess over workflow improving hotkeys/scripts/automations/applications.
     <br> Enjoy environments filled with witty humour.
@@ -36,6 +37,19 @@ experiences:
   # old and the longest-standing space cost. Game-dev background still shows via the
   # MMORPG project. Restore from git history if a role ever wants it.
   items:
+    - company: Freelance
+      role: DevOps Engineer
+      website: ""
+      time: 2025.07 - present
+      tag:
+      location: Remote
+      details: |
+        - Client infrastructure on AWS. EC2, VPC peering, non-overlapping private networks.
+        - Server management, application deployment, CI/CD pipelines.
+      tech:
+        - Terraform
+        - AWS
+
     - company: RealTime SIA
       role: Senior Platform Engineer
       website: ""
@@ -64,11 +78,12 @@ experiences:
       location: Riga, Latvia
       details: |
         - Cloud migration of numerous platforms.
+        - All on AWS. EC2, VPC peering, non-overlapping private networks, Docker Compose.
         - Server deployment, configuration, monitoring and alerting.
         - Network securing and vulnerable application network access fine tuning.
         - Cyberattack analysis and prevention.
       tech:
-        - Terraform+Terragrunt
+        - Terraform
         - Ansible
         - AWS
         - Nginx
